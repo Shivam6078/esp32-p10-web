@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED Matrix Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>LED Matrix Control Panel</h1>
+        <button id="logoutBtn" class="btn">Logout</button>
+    </header>
+    <main id="controlPanel">
+        <!-- Device configuration -->
+        <div class="control‑panel">
+            <h3>Device Settings</h3>
+            <div class="form‑group">
+                <label for="ipInput">ESP32 IP address</label>
+                <input type="text" id="ipInput" placeholder="e.g. 192.168.4.1">
+            </div>
+            <button class="btn" id="saveIpBtn">Save IP</button>
+        </div>
+
+        <!-- Text and scroll settings -->
+        <div class="control‑panel">
+            <h3>Text &amp; Scroll</h3>
+            <div class="form‑group">
+                <label for="textInput">Display text</label>
+                <input type="text" id="textInput" placeholder="Enter message here">
+            </div>
+            <button class="btn" id="setTextBtn">Set Text</button>
+            <div class="form‑group">
+                <label>
+                    <input type="checkbox" id="scrollToggle"> Enable scrolling
+                </label>
+            </div>
+            <div class="form‑group">
+                <label for="scrollSpeed">Scroll speed: <span id="scrollSpeedValue">50</span></label>
+                <input type="range" id="scrollSpeed" min="1" max="100" value="50">
+            </div>
+        </div>
+
+        <!-- Appearance settings -->
+        <div class="control‑panel">
+            <h3>Appearance</h3>
+            <div class="form‑group">
+                <label for="brightness">Brightness: <span id="brightnessValue">100</span></label>
+                <input type="range" id="brightness" min="0" max="100" value="100">
+            </div>
+            <div class="form‑group">
+                <label for="textColor">Text color</label>
+                <input type="color" id="textColor" value="#ffffff">
+            </div>
+            <div class="form‑group">
+                <label>
+                    <input type="checkbox" id="rainbowToggle"> Rainbow mode
+                </label>
+            </div>
+            <div class="form‑group">
+                <label for="fontSelect">Font</label>
+                <select id="fontSelect">
+                    <option value="0">FreeSans</option>
+                    <option value="1">FreeSerif</option>
+                    <option value="2">FreeMono</option>
+                    <option value="3">FreeSansBold</option>
+                </select>
+            </div>
+            <div class="form‑group">
+                <label for="sizeSelect">Font size</label>
+                <select id="sizeSelect">
+                    <option value="6">6 (small)</option>
+                    <option value="9" selected>9 (medium)</option>
+                    <option value="12">12 (large)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="control‑panel">
+            <h3>Actions</h3>
+            <button class="btn" id="saveBtn">Save settings</button>
+            <button class="btn" id="resetBtn">Reset device</button>
+        </div>
+
+        <p id="status" class="status"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

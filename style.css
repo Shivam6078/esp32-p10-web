@@ -1,0 +1,131 @@
+/* General styling for the LED matrix control web‑app */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f1114;
+  color: #e4e4e4;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #1f222a;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #1f222a;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.form‑group {
+  margin-bottom: 15px;
+}
+
+.form‑group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form‑group input[type="text"],
+.form‑group input[type="password"],
+.form‑group input[type="number"],
+.form‑group select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  background: #2a2d36;
+  color: #e4e4e4;
+}
+
+.form‑group input[type="range"] {
+  width: 100%;
+}
+
+.form‑group input[type="color"] {
+  border: none;
+  background: none;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.control‑panel {
+  flex: 1 1 280px;
+  padding: 15px;
+  background: #2a2d36;
+  border-radius: 6px;
+}
+
+.control‑panel h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.status {
+  margin-top: 20px;
+  font-style: italic;
+  color: #78c0a8;
+}
+
+/* Login form specific styling */
+.login‑container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #1f222a;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.login‑container img {
+  max-width: 80%;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.login‑container h2 {
+  margin: 0 0 20px;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
